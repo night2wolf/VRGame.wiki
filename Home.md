@@ -1,4 +1,4 @@
-Welcome to the VRGame wiki!
+Welcome to the VRGame wiki! I encourage you to detail your findings here to share with the rest of the team. Together we can learn the various facets of game development. Organize and link to pages you create here and lets collect the knowledge we are spending so much time gathering.
 
 ## VR Topics
  - [VR Player VRTK Setup](https://github.com/night2wolf/VRGame/wiki/VR-Player-with-VRTK-Setup)
