@@ -1,5 +1,5 @@
 ## Necessary Elements
- ### [VRTK_SDKManager] (Prefab)
+ ### [VRTK_SDKManager]
   - Houses the VRTK_SDKSetups Object that handles detection of what platform the user is using.
   - Located in the Prefabs folder in the VRTK/Examples/ExampleResources/ShareResources/Prefabs
 
