@@ -10,4 +10,4 @@ Welcome to the VRGame wiki!
  - [Ghostly VR Intractable Objects](https://github.com/night2wolf/VRGame/wiki/Ghostly-Intractable-VR-Object)
 
 ## Asset Creation
- - [Recording Animations Using Vive Trackers](https://medium.com/indie-game-devlogs/recording-character-animations-with-the-vive-trackers-fb39aef06e2a)
+ - [Recording Animations Using Vive Trackers](https://medium.com/indie-game-devlogs/recording-character-animations-with-the-vive-trackers-fb39aef06e2a) | [Part Two](https://medium.com/@davidwallin/recording-animations-with-the-vive-trackers-part-2-8646ba8d6b85)
