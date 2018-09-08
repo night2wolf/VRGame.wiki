@@ -7,7 +7,7 @@ Welcome to the VRGame wiki!
 ## VR Documentation
  - [VR Player VRTK Setup](https://github.com/night2wolf/VRGame/wiki/VR-Player-with-VRTK-Setup)
  - [Teleporting](https://github.com/night2wolf/VRGame/wiki/Teleport-Setup)
- - [Ghostly VR Intractable Objects](https://github.com/night2wolf/VRGame/wiki/Ghostly-Intractable-VR-Object)
+ - [Poltergeist Puzzle](https://github.com/night2wolf/VRGame/wiki/Ghostly-Intractable-VR-Object)
 
 ## Asset Creation
  - [Recording Animations Using Vive Trackers](https://medium.com/indie-game-devlogs/recording-character-animations-with-the-vive-trackers-fb39aef06e2a) | [Part Two](https://medium.com/@davidwallin/recording-animations-with-the-vive-trackers-part-2-8646ba8d6b85)
