@@ -1,5 +1,6 @@
 # Object Hierarchy
-- ## (Parent Object} CandlePuzzle - Empty Object
+- ## CandlePuzzle
+  > Empty Object
   - ### Candle
        > - MeshRenderer
        > - Collider
