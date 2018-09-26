@@ -47,6 +47,8 @@ This script is located in the scripts folder. Add the script as a component to t
     > Insert the FlameTrigger object here, this is used for detecting when the objects collide for point activation.
   - #### Puzzle Activated
     > Added for debugging.
+  - #### Rotation Modifier
+    > The a number the is multiplied by the current number of activated puzzle pieces. Meant to adjust difficulty
 
 ## Flame Mechanics (Script)
 Attach this script to the candle to configure the blow out mechanic for the candle.
